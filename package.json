@@ -55,7 +55,7 @@
     "access": "public"
   },
   "devDependencies": {
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "packageManager": "pnpm@10.29.3",
   "keywords": [
